@@ -1,4 +1,4 @@
-<h2 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey There, I'm Rachid Serraf</h2>
+<h2 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey There, Want to Work Together?</h2>
 
 <p align="center">
   <a href="https://rachidserraf.com">Portfolio</a> •
@@ -9,10 +9,6 @@
 ## About Me
 
 Full-stack developer & Systems builder passionate about crafting modern web applications from frontend to backend. Deeply interested in computer science, problem-solving, and building real-world solutions. Thrives in collaborative environments with a strong drive for continuous learning and growth.
-
-- Backend Developer Intern at **HPS**, working on a payments and card-network acquiring platform and migrating PL/SQL stored procedures into Java / Spring Boot microservices
-- Talent at **Zone01 Oujda** (since April 2024)
-- Portfolio: [rachidserraf.com](https://rachidserraf.com)
 
 ## Tech Stack
 
