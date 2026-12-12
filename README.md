@@ -15,13 +15,22 @@ Full-stack developer passionate about crafting modern web applications from fron
 -  Portfolio: [rachidserraf.com](https://rachidserraf.com)
 
 ## Tech Stack
-| Category | Tech Stack | Icons |
-| :--- | :--- | :--- |
-| **Frontend** | `JavaScript (ES6+)` `React.js` `Angular` `Next.js` `HTML5` `CSS3` `Angular Material` | [![Frontend](https://skills.syvixor.com/api/icons?i=js,react,angular,nextjs,html,css,angularmaterial&theme=dark)](https://github.com/syvixor/skills-icons) |
-| **Backend** | `Java` `Spring Boot` `JPA/Hibernate` `Microservices` `Go (Golang)` `Node.js` `Rust` | [![Backend](https://skills.syvixor.com/api/icons?i=java,spring,go,nodejs,rust&theme=dark)](https://github.com/syvixor/skills-icons) |
-| **Databases** | `PostgreSQL` `MongoDB` `SQLite` `Redis` `Liquibase` | [![Databases](https://skills.syvixor.com/api/icons?i=postgresql,mongodb,sqlite,redis&theme=dark)](https://github.com/syvixor/skills-icons) |
-| **APIs & Messaging** | `RESTful` `GraphQL` `WebSockets` `Apache Kafka` | [![APIs & Messaging](https://skills.syvixor.com/api/icons?i=graphql,websocket,kafka&theme=dark)](https://github.com/syvixor/skills-icons) |
-| **DevOps & Tools** | `Docker` `Git` `GitHub` `Gitea` `Jira` `Postman` | [![DevOps & Others](https://skills.syvixor.com/api/icons?i=docker,git,github,gitea,jira,postman&theme=dark)](https://github.com/syvixor/skills-icons) |
+
+### Frontend
+![JavaScript](https://img.shields.io/badge/JavaScript%20(ES6+)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Angular Material](https://img.shields.io/badge/Angular%20Material-757575?style=for-the-badge&logo=angular&logoColor=white)
+
+### Backend
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 
 ## Get in Touch
