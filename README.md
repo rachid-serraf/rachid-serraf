@@ -36,15 +36,6 @@ Full-stack developer passionate about crafting modern web applications from fron
 `Docker` `Git` `GitHub` `Gitea` `Jira` `Postman` <br>
 [![DevOps & Others](https://skills.syvixor.com/api/icons?i=docker,git,github,gitea,jira,postman&theme=dark)](https://github.com/syvixor/skills-icons)
 
-## Featured Projects
-
-- **Buy-01**: E-commerce platform with JWT auth, product catalog, media uploads, and a microservices architecture (API Gateway, Eureka service discovery, Kafka-driven notifications). `Spring Boot 3` `Java 21` `Angular` `MongoDB` `Kafka` `WebFlux` `Docker Compose`
-- **01Blog**: Blogging platform with user management, admin panel, content moderation and reports. `Spring Boot` `Angular` `PostgreSQL` `Redis` `JWT`
-- **Social Media**: Facebook-like network with profiles, groups, real-time chat and notifications. `Go` `Next.js` `SQLite` `Docker` `WebSockets`
-- **Bomberman-dom**: Online multiplayer game with chat, built on a custom lightweight framework at 60 FPS. `JavaScript` `Node.js` `WebSocket`
-- **0-shell**: Lightweight Unix-like shell written in Rust. `Rust` `Linux system calls`
-- **LocalServer**: HTTP/1.1 server in Java with non-blocking I/O (`java.nio`) and CGI support. `Java` `java.nio` `Siege`
-
 ## Get in Touch
 
 📧 [serrafrachiddev@gmail.com](mailto:serrafrachiddev@gmail.com) • 💼 [LinkedIn](https://linkedin.com/in/rachid-serraf) • 🌐 [rachidserraf.com](https://rachidserraf.com)
