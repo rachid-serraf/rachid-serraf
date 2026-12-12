@@ -15,31 +15,14 @@ Full-stack developer passionate about crafting modern web applications from fron
 -  Portfolio: [rachidserraf.com](https://rachidserraf.com)
 
 ## Tech Stack
+| Category | Tech Stack | Icons |
+| :--- | :--- | :--- |
+| **Frontend** | `JavaScript (ES6+)` `React.js` `Angular` `Next.js` `HTML5` `CSS3` `Angular Material` | [![Frontend](https://skills.syvixor.com/api/icons?i=js,react,angular,nextjs,html,css,angularmaterial&theme=dark)](https://github.com/syvixor/skills-icons) |
+| **Backend** | `Java` `Spring Boot` `JPA/Hibernate` `Microservices` `Go (Golang)` `Node.js` `Rust` | [![Backend](https://skills.syvixor.com/api/icons?i=java,spring,go,nodejs,rust&theme=dark)](https://github.com/syvixor/skills-icons) |
+| **Databases** | `PostgreSQL` `MongoDB` `SQLite` `Redis` `Liquibase` | [![Databases](https://skills.syvixor.com/api/icons?i=postgresql,mongodb,sqlite,redis&theme=dark)](https://github.com/syvixor/skills-icons) |
+| **APIs & Messaging** | `RESTful` `GraphQL` `WebSockets` `Apache Kafka` | [![APIs & Messaging](https://skills.syvixor.com/api/icons?i=graphql,websocket,kafka&theme=dark)](https://github.com/syvixor/skills-icons) |
+| **DevOps & Tools** | `Docker` `Git` `GitHub` `Gitea` `Jira` `Postman` | [![DevOps & Others](https://skills.syvixor.com/api/icons?i=docker,git,github,gitea,jira,postman&theme=dark)](https://github.com/syvixor/skills-icons) |
 
-### Frontend
-<img src="https://skills.syvixor.com/api/icons?i=js&theme=dark" width="20" align="center" /> `JavaScript (ES6+)`
-<img src="https://skills.syvixor.com/api/icons?i=react&theme=dark" width="20" align="center" /> `React.js`
-<img src="https://skills.syvixor.com/api/icons?i=angular&theme=dark" width="20" align="center" /> `Angular`
-<img src="https://skills.syvixor.com/api/icons?i=nextjs&theme=dark" width="20" align="center" /> `Next.js`
-<img src="https://skills.syvixor.com/api/icons?i=html&theme=dark" width="20" align="center" /> `HTML5`
-<img src="https://skills.syvixor.com/api/icons?i=css&theme=dark" width="20" align="center" /> `CSS3`
-<img src="https://skills.syvixor.com/api/icons?i=angularmaterial&theme=dark" width="20" align="center" /> `Angular Material`
-
-**Backend**  
-`Java` `Spring Boot` `JPA/Hibernate` `Microservices` `Go (Golang)` `Node.js` `Rust` <br>
-[![Backend](https://skills.syvixor.com/api/icons?i=java,spring,go,nodejs,rust&theme=dark)](https://github.com/syvixor/skills-icons)
-
-**Databases**  
-`PostgreSQL` `MongoDB` `SQLite` `Redis` `Liquibase` <br>
-[![Databases](https://skills.syvixor.com/api/icons?i=postgresql,mongodb,sqlite,redis&theme=dark)](https://github.com/syvixor/skills-icons)
-
-**APIs & Messaging**  
-`RESTful` `GraphQL` `WebSockets` `Apache Kafka` <br>
-[![APIs & Messaging](https://skills.syvixor.com/api/icons?i=graphql,websocket,kafka&theme=dark)](https://github.com/syvixor/skills-icons)
-
-**DevOps & Tools**  
-`Docker` `Git` `GitHub` `Gitea` `Jira` `Postman` <br>
-[![DevOps & Others](https://skills.syvixor.com/api/icons?i=docker,git,github,gitea,jira,postman&theme=dark)](https://github.com/syvixor/skills-icons)
 
 ## Get in Touch
 
