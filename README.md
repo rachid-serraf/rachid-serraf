@@ -16,9 +16,14 @@ Full-stack developer passionate about crafting modern web applications from fron
 
 ## Tech Stack
 
-**Frontend**  
-`JavaScript (ES6+)` `React.js` `Angular` `Next.js` `HTML5` `CSS3` `Angular Material` <br>
-[![Frontend](https://skills.syvixor.com/api/icons?i=js,react,angular,nextjs,html,css,angularmaterial&theme=dark)](https://github.com/syvixor/skills-icons)
+### Frontend
+<img src="https://skills.syvixor.com/api/icons?i=js&theme=dark" width="20" align="center" /> `JavaScript (ES6+)`
+<img src="https://skills.syvixor.com/api/icons?i=react&theme=dark" width="20" align="center" /> `React.js`
+<img src="https://skills.syvixor.com/api/icons?i=angular&theme=dark" width="20" align="center" /> `Angular`
+<img src="https://skills.syvixor.com/api/icons?i=nextjs&theme=dark" width="20" align="center" /> `Next.js`
+<img src="https://skills.syvixor.com/api/icons?i=html&theme=dark" width="20" align="center" /> `HTML5`
+<img src="https://skills.syvixor.com/api/icons?i=css&theme=dark" width="20" align="center" /> `CSS3`
+<img src="https://skills.syvixor.com/api/icons?i=angularmaterial&theme=dark" width="20" align="center" /> `Angular Material`
 
 **Backend**  
 `Java` `Spring Boot` `JPA/Hibernate` `Microservices` `Go (Golang)` `Node.js` `Rust` <br>
